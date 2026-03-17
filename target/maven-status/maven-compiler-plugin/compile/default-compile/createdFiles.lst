@@ -1,0 +1,3 @@
+com\example\locators\CatalogLocators.class
+com\example\config\PlaywrightConfig.class
+com\example\pages\CatalogPage.class
